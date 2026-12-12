@@ -1,7 +1,7 @@
 {
   "domain": "electricity_cost_gateway",
   "name": "Electricity Cost Gateway",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "config_flow": true,
   "documentation": "https://github.com/astroctrl-dev/electricity-cost-gateway",
   "requirements": [],
