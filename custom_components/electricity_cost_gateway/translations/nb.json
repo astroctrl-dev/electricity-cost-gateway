@@ -9,7 +9,7 @@
   },
   "entity": {
     "sensor": {
-      "electricity_price": {"name": "Strømpris"},
+      "electricity_price": {"name": "Nettkostnad for strøm"},
       "source_health": {
         "name": "Kildestatus",
         "state": {"healthy": "Frisk", "error": "Feil", "suppressed": "Undertrykt", "unknown": "Ukjend"}

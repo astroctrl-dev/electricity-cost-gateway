@@ -15,7 +15,7 @@
   },
   "entity": {
     "sensor": {
-      "electricity_price": {"name": "Electricity price"},
+      "electricity_price": {"name": "Grid electricity cost"},
       "source_health": {
         "name": "Source health",
         "state": {"healthy": "Healthy", "error": "Error", "suppressed": "Suppressed", "unknown": "Unknown"}

@@ -1,3 +1,4 @@
 {
-  "name": "Electricity Cost Gateway"
+  "name": "Electricity Cost Gateway",
+  "render_readme": true
 }

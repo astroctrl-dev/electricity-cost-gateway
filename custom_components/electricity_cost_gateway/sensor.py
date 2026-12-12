@@ -105,7 +105,9 @@ async def async_setup_entry(hass, entry, async_add_entities):
         # Supply the original English object ID before localising the name.
         # HA resolves collisions and keeps existing registry IDs by unique ID.
         english = entity._attr_name
-        entity.entity_id = "sensor." + english.lower().replace(" ", "_").replace("–", "_")
+        object_id = ("electricity_grid_cost" if isinstance(entity, ArvaPriceSensor)
+                     else english.lower().replace(" ", "_").replace("–", "_"))
+        entity.entity_id = "sensor." + object_id
         entity._attr_name = names[entity._attr_translation_key]
     async_add_entities(entities)
 
@@ -119,7 +121,7 @@ class ArvaNamedSensor(CoordinatorEntity, SensorEntity):
 
 class ArvaPriceSensor(ArvaNamedSensor):
     _attr_has_entity_name = True
-    _attr_name = "Electricity price"
+    _attr_name = "Grid electricity cost"
     _attr_translation_key = "electricity_price"
     _attr_native_unit_of_measurement = "NOK/kWh"
 
