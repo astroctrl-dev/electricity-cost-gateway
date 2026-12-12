@@ -1,0 +1,14 @@
+{
+  "config": {
+    "error": {"select_arva": "Select Arva to continue."},
+    "step": {"user": {
+      "title": "Arva electricity prices",
+      "description": "Configure the Arva source.",
+      "data": {"source": "Electricity grid operators", "name_language": "Friendly name language", "tax_profile": "Tax profile"}
+    }}
+  },
+  "options": {
+    "error": {"select_arva": "Select Arva to continue."},
+    "step": {"init": {"title": "Gateway options", "data": {"source": "Electricity grid operators", "name_language": "Friendly name language"}}}
+  }
+}

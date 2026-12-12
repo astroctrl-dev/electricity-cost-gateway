@@ -1,0 +1,44 @@
+{
+  "config": {
+    "error": {"select_arva": "Select Arva to continue."},
+    "step": {
+      "user": {
+        "title": "Arva electricity prices",
+        "description": "Configure the Arva source.",
+        "data": {"source": "Electricity grid operators", "name_language": "Friendly name language", "tax_profile": "Tax profile"}
+      }
+    }
+  },
+  "options": {
+    "error": {"select_arva": "Select Arva to continue."},
+    "step": {"init": {"title": "Gateway options", "data": {"source": "Electricity grid operators", "name_language": "Friendly name language"}}}
+  },
+  "entity": {
+    "sensor": {
+      "electricity_price": {"name": "Electricity price"},
+      "source_health": {
+        "name": "Source health",
+        "state": {"healthy": "Healthy", "error": "Error", "suppressed": "Suppressed", "unknown": "Unknown"}
+      },
+      "arva_value_status": {
+        "name": "Tariff value status",
+        "state": {"fresh": "Fresh", "stale": "Stale", "unavailable": "Unavailable"}
+      },
+      "day_energy_rate": {"name": "Day energy rate"},
+      "night_energy_rate": {"name": "Night energy rate"},
+      "consumption_tax": {"name": "Consumption tax"},
+      "energy_fund": {"name": "Energy Fund"},
+      "vat": {"name": "VAT"},
+      "capacity_0_2": {"name": "Monthly capacity charge 0–2 kW"},
+      "capacity_2_5": {"name": "Monthly capacity charge 2–5 kW"},
+      "capacity_5_10": {"name": "Monthly capacity charge 5–10 kW"},
+      "capacity_10_15": {"name": "Monthly capacity charge 10–15 kW"},
+      "capacity_15_20": {"name": "Monthly capacity charge 15–20 kW"},
+      "capacity_20_25": {"name": "Monthly capacity charge 20–25 kW"},
+      "capacity_25_50": {"name": "Monthly capacity charge 25–50 kW"},
+      "capacity_50_75": {"name": "Monthly capacity charge 50–75 kW"},
+      "capacity_75_100": {"name": "Monthly capacity charge 75–100 kW"},
+      "capacity_plus": {"name": "Monthly capacity charge from 100 kW"}
+    }
+  }
+}

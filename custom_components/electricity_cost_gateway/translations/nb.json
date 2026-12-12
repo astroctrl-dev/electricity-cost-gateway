@@ -1,0 +1,38 @@
+{
+  "config": {
+    "error": {"select_arva": "Velg Arva for å fortsette."},
+    "step": {"user": {"title": "Strømpriser fra Arva", "data": {"source": "Nettselskaper", "name_language": "Språk for visningsnavn", "tax_profile": "Avgiftsprofil"}}}
+  },
+  "options": {
+    "error": {"select_arva": "Velg Arva for å fortsette."},
+    "step": {"init": {"title": "Innstillinger", "data": {"source": "Nettselskaper", "name_language": "Språk for visningsnavn"}}}
+  },
+  "entity": {
+    "sensor": {
+      "electricity_price": {"name": "Strømpris"},
+      "source_health": {
+        "name": "Kildestatus",
+        "state": {"healthy": "Frisk", "error": "Feil", "suppressed": "Undertrykt", "unknown": "Ukjend"}
+      },
+      "arva_value_status": {
+        "name": "Tariffstatus",
+        "state": {"fresh": "Oppdatert", "stale": "Foreldet", "unavailable": "Utilgjengelig"}
+      },
+      "day_energy_rate": {"name": "Energiledd dag"},
+      "night_energy_rate": {"name": "Energiledd natt"},
+      "consumption_tax": {"name": "Forbruksavgift"},
+      "energy_fund": {"name": "Energifond"},
+      "vat": {"name": "Merverdiavgift"},
+      "capacity_0_2": {"name": "Månedlig kapasitetsledd 0–2 kW"},
+      "capacity_2_5": {"name": "Månedlig kapasitetsledd 2–5 kW"},
+      "capacity_5_10": {"name": "Månedlig kapasitetsledd 5–10 kW"},
+      "capacity_10_15": {"name": "Månedlig kapasitetsledd 10–15 kW"},
+      "capacity_15_20": {"name": "Månedlig kapasitetsledd 15–20 kW"},
+      "capacity_20_25": {"name": "Månedlig kapasitetsledd 20–25 kW"},
+      "capacity_25_50": {"name": "Månedlig kapasitetsledd 25–50 kW"},
+      "capacity_50_75": {"name": "Månedlig kapasitetsledd 50–75 kW"},
+      "capacity_75_100": {"name": "Månedlig kapasitetsledd 75–100 kW"},
+      "capacity_plus": {"name": "Månedlig kapasitetsledd fra 100 kW"}
+    }
+  }
+}
